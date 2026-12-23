@@ -724,6 +724,14 @@
     "LEFT",
     "RIGHT"
   ],
+  "ShieldPiercer": [
+    "DOWN",
+    "UP",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "UP",
+  ],
   "SoloSilo": [
     "DOWN",
     "UP",
@@ -753,6 +761,13 @@
     "UP",
     "DOWN",
     "LEFT"
+  ],
+  "StoneBurner": [
+    "DOWN",
+    "RIGHT",
+    "UP",
+    "DOWN",
+    "DOWN",
   ],
   "SuperEarthFlag": [
     "DOWN",
