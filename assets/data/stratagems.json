@@ -159,6 +159,15 @@
     "UP",
     "UP"
   ],
+  "DataJack": [
+    "DOWN",
+    "DOWN",
+    "DOWN",
+    "LEFT",
+    "UP",
+    "UP",
+    "UP"
+  ],
   "DefoliationTool": [
     "DOWN",
     "LEFT",
@@ -730,7 +739,7 @@
     "LEFT",
     "RIGHT",
     "DOWN",
-    "UP",
+    "UP"
   ],
   "SoloSilo": [
     "DOWN",
@@ -767,7 +776,7 @@
     "RIGHT",
     "UP",
     "DOWN",
-    "DOWN",
+    "DOWN"
   ],
   "SuperEarthFlag": [
     "DOWN",
