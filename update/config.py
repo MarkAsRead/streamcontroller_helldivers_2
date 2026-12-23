@@ -144,6 +144,11 @@ STRATAGEM_MAPPINGS = {
         "svg": "Upload Data",
         "name": "Tactical Video Camera",
     },
+      "DataJack": {
+        "wiki": "Data Jack",
+        "svg": "Data Jack",
+        "name": "Data Jack",
+    },
     # =========================================================================
     # PATRIOTIC ADMINISTRATION CENTER (WEAPONS)
     # =========================================================================
