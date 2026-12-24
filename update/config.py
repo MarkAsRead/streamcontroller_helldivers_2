@@ -306,6 +306,16 @@ STRATAGEM_MAPPINGS = {
     # =========================================================================
     # HANGAR
     # =========================================================================
+    "BuzzardMiniNukeStrike": {
+        "wiki": "Buzzard Mini-Nuke Strike",
+        "svg": "Buzzard Mini-Nuke Strike",
+        "name": "Buzzard Mini-Nuke Strike",
+    },
+    "BuzzardNapalmBarrage": {
+        "wiki": "Buzzard Napalm Barrage",
+        "svg": "Buzzard Napalm Barrage",
+        "name": "Buzzard Napalm Barrage",
+    },
     "EagleStrafingRun": {
         "wiki": "Eagle Strafing Run",
         "svg": "Eagle Strafing Run",
