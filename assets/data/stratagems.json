@@ -103,6 +103,22 @@
     "UP",
     "LEFT"
   ],
+  "BuzzardMiniNukeStrike": [
+    "UP",
+    "LEFT",
+    "DOWN",
+    "DOWN",
+    "UP",
+    "UP",
+  ],
+  "BuzzardNapalmBarrage": [
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "DOWN"
+  ],
   "C4Pack": [
     "DOWN",
     "RIGHT",
